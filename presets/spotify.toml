@@ -1,0 +1,14 @@
+name = "Spotify"
+description = "The song shown in the Spotify desktop app's window title."
+kind = "music"
+
+[match]
+process = 'spotify'
+title = '^(?P<track>.+?)\s[-–—]\s(?P<artist>.+)$'
+exclude_title = '^(?:Spotify(?: Free| Premium)?|Advertisement|Drag|Playlist|Search|Home|Your Library|Liked Songs|Radio|Now Playing|Friends|Browse)(?:\s[-–—]\s.*)?$'
+
+[activity]
+details = "{track|cut:100}"
+state = "by {artist|cut:60}"
+large_image = "spotify"
+large_text = "Spotify"

@@ -1,0 +1,13 @@
+name = "YouTube"
+description = "A video open in Chrome, Edge, Firefox, Brave, Opera, Vivaldi, Arc, Zen or LibreWolf."
+kind = "video"
+
+[match]
+process = '(?:chrome|chromium|msedge|firefox|brave|opera|vivaldi|arc|zen|librewolf)'
+title = '^(?:\(\d+\+?\)\s+)?(?P<video>.+?)\s[-–—]\sYouTube(?: [-–—] (?:(?:Personal|Work|Private|Guest|Profile \d+)\s[-–—]\s)?(?:Google Chrome|Chromium|Microsoft Edge|Mozilla Firefox|Brave|Opera|Vivaldi|Arc|Zen|LibreWolf))?$'
+
+[activity]
+details = "Watching {video|cut:100}"
+state = "on YouTube"
+large_image = "youtube"
+large_text = "YouTube"

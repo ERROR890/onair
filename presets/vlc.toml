@@ -1,0 +1,13 @@
+name = "VLC media player"
+description = "The media playing in VLC media player."
+kind = "video"
+
+[match]
+process = 'vlc'
+title = '^(?P<file>.+?)(?:\.(?:mp4|mkv|avi|mov|wmv|webm|flv|mp3|flac|ogg|wav|m4a|m4v|ts|m2ts))?\s[-–—]\sVLC media player$'
+
+[activity]
+details = "{file|cut:110}"
+state = "in VLC media player"
+large_image = "vlc"
+large_text = "VLC media player"

@@ -1,0 +1,13 @@
+name = "Visual Studio Code"
+description = "The file and workspace open in Visual Studio Code or Cursor."
+kind = "other"
+
+[match]
+process = '(?:code|code-insiders|cursor|windsurf|vscodium)'
+title = '^[●\s]*(?P<file>.+?)\s[-–—]\s(?P<workspace>.+?)\s[-–—]\s(?:Visual Studio Code|Cursor|Windsurf|VSCodium)$'
+
+[activity]
+details = "Editing {file|cut:80}"
+state = "in {workspace|cut:80}"
+large_image = "vscode"
+large_text = "Visual Studio Code"

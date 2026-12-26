@@ -1,0 +1,14 @@
+name = "Minecraft"
+description = "The world or server you are in on Minecraft: Java Edition."
+kind = "game"
+
+[match]
+process = '(?:javaw|java)'
+title = '^Minecraft\*? (?P<version>\S+)\s[-–—]\s(?P<world>.+)$'
+exclude_title = '^Minecraft Launcher'
+
+[activity]
+details = "Playing Minecraft {version|cut:40}"
+state = "{world|cut:90}"
+large_image = "minecraft"
+large_text = "Minecraft"

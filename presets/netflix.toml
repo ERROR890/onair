@@ -1,0 +1,14 @@
+name = "Netflix"
+description = "A title open on Netflix in a supported browser."
+kind = "video"
+
+[match]
+process = '(?:chrome|chromium|msedge|firefox|brave|opera|vivaldi|arc|zen|librewolf)'
+title = '^(?:\(\d+\+?\)\s+)?(?P<show>.+?)(?:\s*\|\s*Netflix(?: Official Site)?|\s[-–—]\sNetflix)(?: [-–—] (?:(?:Personal|Work|Private|Guest|Profile \d+)\s[-–—]\s)?(?:Google Chrome|Chromium|Microsoft Edge|Mozilla Firefox|Brave|Opera|Vivaldi|Arc|Zen|LibreWolf))?$'
+exclude_title = '^Netflix$'
+
+[activity]
+details = "Watching {show|cut:100}"
+state = "on Netflix"
+large_image = "netflix"
+large_text = "Netflix"

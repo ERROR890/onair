@@ -1,0 +1,13 @@
+name = "Roblox Studio"
+description = "The place open in Roblox Studio."
+kind = "game"
+
+[match]
+process = 'robloxstudiobeta'
+title = '^(?P<place>.+?)\s[-–—]\sRoblox Studio(?: Beta)?$'
+
+[activity]
+details = "Building {place|cut:100}"
+state = "in Roblox Studio"
+large_image = "roblox_studio"
+large_text = "Roblox Studio"

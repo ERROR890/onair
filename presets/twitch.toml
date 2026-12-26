@@ -1,0 +1,13 @@
+name = "Twitch"
+description = "A Twitch channel open in a supported browser."
+kind = "video"
+
+[match]
+process = '(?:chrome|chromium|msedge|firefox|brave|opera|vivaldi|arc|zen|librewolf)'
+title = '^(?:\(\d+\+?\)\s+)?(?P<channel>.+?)\s[-–—]\sTwitch(?: [-–—] (?:(?:Personal|Work|Private|Guest|Profile \d+)\s[-–—]\s)?(?:Google Chrome|Chromium|Microsoft Edge|Mozilla Firefox|Brave|Opera|Vivaldi|Arc|Zen|LibreWolf))?$'
+
+[activity]
+details = "Watching {channel|cut:100}"
+state = "on Twitch"
+large_image = "twitch"
+large_text = "Twitch"

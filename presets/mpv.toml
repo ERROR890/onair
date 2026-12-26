@@ -1,0 +1,13 @@
+name = "mpv"
+description = "The media playing in the mpv player."
+kind = "video"
+
+[match]
+process = 'mpv'
+title = '^(?P<file>.+?)(?:\.(?:mp4|mkv|avi|mov|wmv|webm|flv|mp3|flac|ogg|wav|m4a|m4v|ts|m2ts))?\s[-–—]\smpv(?:\s*\(.*\))?$'
+
+[activity]
+details = "{file|cut:110}"
+state = "in mpv"
+large_image = "mpv"
+large_text = "mpv"

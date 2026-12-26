@@ -1,0 +1,13 @@
+name = "YouTube Music"
+description = "The song or video playing on YouTube Music in a supported browser."
+kind = "music"
+
+[match]
+process = '(?:chrome|chromium|msedge|firefox|brave|opera|vivaldi|arc|zen|librewolf)'
+title = '^(?:\(\d+\+?\)\s+)?(?P<track>.+?)\s[-–—]\sYouTube Music(?: [-–—] (?:(?:Personal|Work|Private|Guest|Profile \d+)\s[-–—]\s)?(?:Google Chrome|Chromium|Microsoft Edge|Mozilla Firefox|Brave|Opera|Vivaldi|Arc|Zen|LibreWolf))?$'
+
+[activity]
+details = "{track|cut:110}"
+state = "on YouTube Music"
+large_image = "youtube_music"
+large_text = "YouTube Music"
