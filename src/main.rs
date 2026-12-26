@@ -22,6 +22,7 @@ use onair::state::{self, CurrentPresence, DaemonState};
 use onair::window;
 
 const VERSION: &str = env!("CARGO_PKG_VERSION");
+#[cfg(windows)]
 const AUTOSTART_KEY: &str = "onair";
 
 enum CliError {
