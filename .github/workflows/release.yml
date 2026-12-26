@@ -45,7 +45,7 @@ jobs:
           mkdir -p "dist/$name"
           cp README.md CHANGELOG.md LICENSE "dist/$name/"
           cp target/release/onair.exe "dist/$name/onair.exe"
-          7z a "dist/$name.zip" "dist/$name"
+          (cd dist && 7z a "$name.zip" "$name")
 
       - uses: actions/upload-artifact@v7
         with:
